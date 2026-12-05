@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.11.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
+## Unreleased — work-in-progress checkpoint
+
+### Fixed
+- `MockProvider._generate_mock_analysis` now emits generic advisory best-practice guidance when skill content is present but contains none of the specific magic keywords, instead of returning a bare "Mock Analysis" placeholder. Improves `/api/llm/analyze` usefulness in mock/development mode.
+
 ## 1.10.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.

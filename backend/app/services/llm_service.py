@@ -253,10 +253,16 @@ class MockProvider(LLMProvider):
                     analysis_sections.append("- Ensure platform availability checks (@available)")
                     analysis_sections.append("- Use platform-specific modifiers conditionally")
 
-                if "accessibility" in content_lower or "accessibility" in content_lower.lower():
+                if "accessibility" in content_lower:
                     analysis_sections.append("## Accessibility")
                     analysis_sections.append("- Add `label` modifiers to interactive elements")
                     analysis_sections.append("- Ensure sufficient color contrast")
+
+                if not analysis_sections:
+                    analysis_sections.append("## General Best Practices")
+                    analysis_sections.append("- Keep the skill focused on a single, well-scoped task")
+                    analysis_sections.append("- Prefer `async/await` over completion handlers")
+                    analysis_sections.append("- Guard platform-specific code with `@available` checks")
 
         if not analysis_sections:
             analysis_sections = ["## Mock Analysis"]
