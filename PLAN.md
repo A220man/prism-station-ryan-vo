@@ -69,7 +69,7 @@ Tests: `backend/tests/test_main.py::TestSkillEndpoints::test_search_skills`
 
 ### llm-integration — LLM-powered skill analysis
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Analyze skill for best practices (optional, advisory)
@@ -79,5 +79,5 @@ Acceptance:
 
 Implementation: `backend/app/services/llm_service.py`, `backend/app/api/llm.py`, `backend/app/main.py`
 
-Tests: `backend/tests/test_main.py::TestLLMEndpoints::test_llm_status_unavailable`, `backend/tests/test_main.py::TestLLMEndpoints::test_llm_analyze_unavailable`, `backend/tests/test_main.py::TestLLMEndpoints::test_llm_cross_platform_unavailable`, `backend/tests/test_main.py::TestLLMEndpoints::test_llm_deprecated_apis_unavailable`, `backend/tests/test_main.py::TestLLMEndpoints::test_llm_analyze_unauthorized`
+Tests: `backend/tests/test_main.py::TestLLMEndpoints::test_llm_status_unavailable`, `backend/tests/test_main.py::TestLLMEndpoints::test_llm_analyze_unavailable`, `backend/tests/test_main.py::TestLLMEndpoints::test_llm_cross_platform_unavailable`, `backend/tests/test_main.py::TestLLMEndpoints::test_llm_deprecated_apis_unavailable`, `backend/tests/test_main.py::TestLLMEndpoints::test_llm_analyze_unauthorized`, `backend/tests/test_main.py::TestLLMEndpoints::test_mock_provider_general_advisory_for_plain_content`
 

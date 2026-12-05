@@ -133,7 +133,7 @@
     {
       "id": "llm-integration",
       "title": "LLM-powered skill analysis",
-      "status": "in_progress",
+      "status": "done",
       "acceptance": [
         "Analyze skill for best practices (optional, advisory)",
         "Suggest improvements for cross-platform compatibility",
@@ -150,7 +150,8 @@
         "backend/tests/test_main.py::TestLLMEndpoints::test_llm_analyze_unavailable",
         "backend/tests/test_main.py::TestLLMEndpoints::test_llm_cross_platform_unavailable",
         "backend/tests/test_main.py::TestLLMEndpoints::test_llm_deprecated_apis_unavailable",
-        "backend/tests/test_main.py::TestLLMEndpoints::test_llm_analyze_unauthorized"
+        "backend/tests/test_main.py::TestLLMEndpoints::test_llm_analyze_unauthorized",
+        "backend/tests/test_main.py::TestLLMEndpoints::test_mock_provider_general_advisory_for_plain_content"
       ]
     }
   ]
