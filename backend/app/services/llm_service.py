@@ -257,6 +257,11 @@ class MockProvider(LLMProvider):
                     analysis_sections.append("## Accessibility")
                     analysis_sections.append("- Add `label` modifiers to interactive elements")
                     analysis_sections.append("- Ensure sufficient color contrast")
+                
+                if "performance" in content_lower:
+                    analysis_sections.append("## Performance")
+                    analysis_sections.append("- Optimize rendering performance")
+                    analysis_sections.append("- Use efficient data structures and algorithms")
 
                 if not analysis_sections:
                     analysis_sections.append("## General Best Practices")
