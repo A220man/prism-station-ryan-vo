@@ -262,6 +262,10 @@ class MockProvider(LLMProvider):
                     analysis_sections.append("## Performance")
                     analysis_sections.append("- Optimize rendering performance")
                     analysis_sections.append("- Use efficient data structures and algorithms")
+                
+                if "security" in content_lower:
+                    analysis_sections.append("## Security")
+                    analysis_sections.append("- Review security best practices for the identified platforms")
 
                 if not analysis_sections:
                     analysis_sections.append("## General Best Practices")

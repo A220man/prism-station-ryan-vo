@@ -512,4 +512,21 @@ class TestLLMEndpoints:
         assert result.provider == "mock"
         assert "Performance" in result.content
         assert "Mock Analysis" not in result.content
+    def test_mock_provider_security_keyword(self):
+        """Mock provider returns security advisory when security keyword is present."""
+        import asyncio
+        from app.services.llm_service import MockProvider
+
+        provider = MockProvider(api_key="test", model="mock-model")
+        prompt = (
+            "Analyze this skill file for a developer building cross-platform SwiftUI applications.\n\n"
+            "Platform targets: iOS\n\nSkill content:\n```\n"
+            "# SKILL.md\nname: Security Skill\nversion: 1.0.0\nThis skill focuses on security best practices.\n```\n\nProvide advisory analysis with specific, actionable suggestions."
+        )
+        result = asyncio.get_event_loop().run_until_complete(
+            provider.complete(prompt, system_prompt="system")
+        )
+        assert result.provider == "mock"
+        assert "Security" in result.content
+        assert "Mock Analysis" not in result.content
 
